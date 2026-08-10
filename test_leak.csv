@@ -1,0 +1,3 @@
+timestamp,zone_id,zone_name,inlet,outlet,pressure_in,pressure_out,population,demand,supply,deficit_pct,leak_flag
+2026-01-01 00:00:00,C,MG Road,734703,668620,30,25,7000,945000,668620,29.25,1
+2026-01-01 00:30:00,C,MG Road,742327,661888,30,26,7000,945000,661888,29.96,1
